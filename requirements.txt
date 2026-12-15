@@ -1,0 +1,14 @@
+# The notebook ran on Kaggle with Python 3.7.12.
+torch
+torchvision
+numpy
+pandas
+scipy
+scikit-image
+scikit-learn
+opencv-python-headless
+pillow
+albumentations
+matplotlib
+tqdm
+wandb
